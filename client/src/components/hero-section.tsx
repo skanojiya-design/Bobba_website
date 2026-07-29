@@ -154,12 +154,11 @@ export default function HeroSection() {
         transition={{ delay: 1.2, duration: 0.6 }}
       >
         <motion.div
-          className="h-10 w-px"
+          className="h-10 w-px origin-top"
           style={{ background: 'linear-gradient(to bottom, transparent, #1A56DB)' }}
+          initial={{ scaleY: 0.4 }}
           animate={{ scaleY: [0.4, 1, 0.4], opacity: [0.4, 1, 0.4] }}
           transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
-          // scale from the top so it reads as a downward pulse
-          initial={{ scaleY: 0.4 }}
         />
         <span className="text-xs">Scroll</span>
       </motion.div>
